@@ -13,6 +13,12 @@
     "ts_utc": "2026-11-29T16:43:42Z",
     "ts_local": "2026-11-29T16:43:42+00:00",
     "detail": "send_local=2026-11-29T16:48:00+00:00"
+   },
+   {
+    "event": "dry_run_sent",
+    "ts_utc": "2026-11-29T16:48:04Z",
+    "ts_local": "2026-11-29T16:48:04+00:00",
+    "detail": "sent to the dry-run address"
    }
   ],
   "name": "M Rule",
@@ -29,7 +35,7 @@
   "slot_utc": "2026-11-29T16:48:00Z",
   "send_utc": "2026-11-29T16:48:00Z",
   "send_local": "2026-11-29T16:48:00+00:00",
-  "status": "scheduled",
+  "status": "dry_run_sent",
   "reply_label": "",
   "issue": null,
   "position": 0,
