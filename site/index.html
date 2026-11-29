@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Outreach dashboard</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#ffffff; --text:#1d1d1b; --muted:#6b6b66; --line:#e3e2dd; --accent:#2f5d8a;
+          --ok:#2e7d4f; --warn:#b26a00; --bad:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1e1e1c; --text:#ecebe6; --muted:#9c9b95;
+          --line:#33322e; --accent:#7fb0e0; --ok:#6cc08b; --warn:#e0a54a; --bad:#ef8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; }
+  main { max-width:1200px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .muted { color:var(--muted); }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  #lock { max-width:380px; margin:12vh auto; }
+  input, select, button { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px;
+          background:var(--panel); color:var(--text); }
+  button { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .banner { margin:12px 0; padding:10px 12px; border-radius:8px; border:1px solid var(--bad); color:var(--bad); display:none; }
+  .chips span { display:inline-block; margin:0 6px 6px 0; padding:3px 9px; border:1px solid var(--line); border-radius:999px; }
+  .table-wrap { overflow-x:auto; margin-top:12px; }
+  table { width:100%; border-collapse:collapse; min-width:860px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:600; color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.03em; }
+  tr.item { cursor:pointer; }
+  tr.item:hover { background:color-mix(in srgb, var(--accent) 7%, transparent); }
+  .st-sent, .st-replied { color:var(--ok); } .st-failed, .st-bounced, .st-pulled { color:var(--bad); }
+  .st-scheduled, .st-dry_run_sent { color:var(--warn); }
+  pre { white-space:pre-wrap; margin:0; font:13px/1.5 ui-monospace, Menlo, monospace; }
+  .detail td { background:color-mix(in srgb, var(--accent) 4%, transparent); }
+  #sched { margin:12px 0; padding:12px 14px; }
+  #sched h2 { font-size:14px; margin:0 0 6px; }
+  #sched .day { font-weight:600; margin:10px 0 2px; }
+  #sched .win { display:flex; gap:10px; flex-wrap:wrap; padding:2px 0; }
+  #sched .win .t { min-width:150px; font-variant-numeric:tabular-nums; }
+  #sched .late { color:var(--bad); }
+  #sched .win.scheduled .t, #sched .win.scheduled .n { color:var(--warn); }
+  #sched .win.sent .t, #sched .win.sent .n { color:var(--ok); }
+  #sched .win.bounced .t, #sched .win.bounced .n { color:var(--bad); }
+  .tabs { display:flex; gap:6px; margin:14px 0 10px; }
+  .tabs button { background:var(--panel); color:var(--text); border-color:var(--line); }
+  .tabs button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .chat { display:grid; grid-template-columns:320px 1fr; gap:14px; margin-top:10px; align-items:start; }
+  .plist { max-height:78vh; overflow-y:auto; padding:6px; }
+  .pitem { padding:9px 10px; border-radius:8px; cursor:pointer; border:1px solid transparent; }
+  .pitem:hover { background:color-mix(in srgb, var(--accent) 7%, transparent); }
+  .pitem.on { border-color:var(--accent); background:color-mix(in srgb, var(--accent) 10%, transparent); }
+  .pitem b { display:block; } .pitem small { color:var(--muted); display:block; }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border:1px solid var(--line); border-radius:999px; margin-left:6px; }
+  .tag.positive { color:var(--ok); border-color:var(--ok); } .tag.negative { color:var(--bad); border-color:var(--bad); }
+  #thread { padding:14px; max-height:78vh; overflow-y:auto; }
+  #thread h2 { font-size:16px; margin:0 0 2px; }
+  .msg { max-width:86%; margin:12px 0; padding:10px 12px; border-radius:12px; border:1px solid var(--line); }
+  .msg.in { background:var(--panel); margin-right:auto; }
+  .msg.out { background:color-mix(in srgb, var(--accent) 12%, var(--panel)); margin-left:auto; }
+  .msg .hd { font-size:12px; color:var(--muted); margin-bottom:6px; }
+  .msg .subj { font-weight:600; margin-bottom:4px; }
+  .msg details { margin-top:6px; } .msg summary { cursor:pointer; color:var(--muted); font-size:12px; }
+  .atts { margin-top:8px; display:flex; flex-wrap:wrap; gap:6px; }
+  .att { font-size:12px; padding:4px 9px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--text); }
+  button.att { cursor:pointer; } .att.off { color:var(--muted); }
+  .sec h3 { font-size:13px; margin:10px 4px 6px; display:flex; align-items:center; gap:8px; }
+  .sec h3 label { margin-left:auto; font-weight:400; font-size:12px; color:var(--muted); cursor:pointer; }
+  .sec.badhi h3 { color:var(--ok); }
+  .sec .empty { margin:4px 2px 8px; padding:14px; border:1px dashed var(--line); border-radius:8px; color:var(--muted); font-size:12px; text-align:center; }
+  .sec.over { background:color-mix(in srgb, var(--accent) 6%, transparent); border-radius:8px; }
+  .pitem { position:relative; } .pitem[draggable=true] { cursor:grab; } .pitem.drag { opacity:.4; }
+  .pitem.before { box-shadow:0 -2px 0 var(--accent); } .pitem.after { box-shadow:0 2px 0 var(--accent); }
+  .pitem textarea.note { width:100%; margin-top:6px; padding:4px 6px; font:inherit; font-size:12px; resize:vertical; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:6px; }
+  .note-view { margin:4px 0 8px; padding:8px 10px; border-left:3px solid var(--ok); background:color-mix(in srgb, var(--ok) 8%, transparent); white-space:pre-wrap; }
+  .pitem .mv { position:absolute; top:6px; right:6px; padding:0 6px; font-size:12px; background:transparent; color:var(--muted); border-color:var(--line); }
+  @media (max-width:760px) { .chat { grid-template-columns:1fr; } .plist, #thread { max-height:none; } .msg { max-width:100%; } }
+</style>
+</head>
+<body>
+<main>
+  <div id="lock" class="panel">
+    <h1>Outreach dashboard</h1>
+    <p class="muted">Locked. Enter the passphrase to decrypt (it never leaves this browser).</p>
+    <form id="unlock" class="row">
+      <input id="pw" type="password" autocomplete="current-password" placeholder="Passphrase" required style="flex:1">
+      <button type="submit">Unlock</button>
+    </form>
+    <p id="err" class="muted"></p>
+  </div>
+
+  <div id="app" hidden>
+    <h1>Outreach dashboard</h1>
+    <p class="muted" id="meta"></p>
+    <div class="banner" id="stale"></div>
+    <div class="banner" id="saved"></div>
+    <div class="chips" id="counts"></div>
+    <div class="panel" id="sched"></div>
+    <div class="tabs">
+      <button id="tab-mails" class="on">All mails</button>
+      <button id="tab-chats">Conversations <span id="chat-n"></span></button>
+    </div>
+    <div id="view-chats" hidden>
+      <div class="row"><input id="cq" placeholder="Search replied professors or message text…" style="flex:1;min-width:200px"></div>
+      <p class="muted" id="chat-meta"></p>
+      <div class="chat">
+        <div class="panel plist" id="plist"></div>
+        <div class="panel" id="thread"><p class="muted">Pick a professor on the left.</p></div>
+      </div>
+    </div>
+    <div id="view-mails">
+    <div class="row">
+      <select id="status"><option value="">All statuses</option></select>
+      <select id="label"><option value="">All reply labels</option></select>
+      <input id="q" placeholder="Search professor, university, country…" style="flex:1;min-width:200px">
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Professor</th><th>University</th><th>Country</th><th>Domain</th><th>Status</th>
+          <th>Reply</th><th>Send (local)</th><th>Send (UTC)</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    </div>
+  </div>
+</main>
+<script>
+const ITER_MIN = 100000;
+const BASE = `https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/site/`;
+const RAW = BASE + "data.enc.json";
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA = null, PASS = "", THREADS = null, CUR = null, SAVED_COPY = false;
+
+async function decrypt(blob, pass) {
+  if (blob.iter < ITER_MIN) throw new Error("bad data");
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name:"PBKDF2", salt:b64(blob.salt), iterations:blob.iter, hash:"SHA-256"},
+                                            base, {name:"AES-GCM", length:256}, false, ["decrypt"]);
+  const plain = await crypto.subtle.decrypt({name:"AES-GCM", iv:b64(blob.iv)}, key, b64(blob.ct));
+  return JSON.parse(new TextDecoder().decode(plain));
+}
+
+document.getElementById("unlock").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const err = document.getElementById("err");
+  err.textContent = "Decrypting…";
+  try {
+    // Latest data straight from the repo (the runner commits it); fall back to the deployed copy.
+    // Two tries at the live copy, then the copy deployed with this page (flagged by a banner in render()).
+    let res = null;
+    for (let i = 0; i < 2 && !(res && res.ok); i++)
+      res = await fetch(RAW + "?t=" + Date.now(), {cache:"no-store"}).catch(() => null);
+    SAVED_COPY = !(res && res.ok);
+    if (SAVED_COPY) res = await fetch("data.enc.json", {cache:"no-store"});
+    const blob = await res.json();
+    PASS = document.getElementById("pw").value;
+    DATA = await decrypt(blob, PASS);
+    document.getElementById("lock").hidden = true;
+    document.getElementById("app").hidden = false;
+    render();
+  } catch (e) { err.textContent = "Wrong passphrase, or no data published yet."; }
+});
+
+function render() {
+  const poll = DATA.last_poll_utc ? new Date(DATA.last_poll_utc) : null;
+  document.getElementById("meta").textContent =
+    `Data generated ${new Date(DATA.generated_utc).toLocaleString()} · last inbox poll ` +
+    (poll ? poll.toLocaleString() : "never");
+  const stale = document.getElementById("stale");
+  if (poll && (Date.now() - poll) > 90 * 60 * 1000) {
+    stale.style.display = "block";
+    stale.textContent = "The runner hasn't polled for over 90 minutes. Check the Actions tab and open needs-attention issues.";
+  }
+  // Never show old numbers silently: say so when the live copy could not be loaded, or the data is old.
+  const saved = document.getElementById("saved"), age = Date.now() - new Date(DATA.generated_utc);
+  if (SAVED_COPY || age > 60 * 60 * 1000) {
+    saved.style.display = "block";
+    saved.textContent = (SAVED_COPY ? "Could not load the latest data from GitHub, so this is a saved copy. " : "") +
+      "These numbers are from " + new Date(DATA.generated_utc).toLocaleString() +
+      ", so today's emails may be missing. Reload the page to try again.";
+  }
+  document.getElementById("counts").innerHTML = Object.entries(DATA.counts)
+    .map(([k, v]) => `<span class="st-${esc(k)}">${esc(k)}: ${v}</span>`).join("");
+  const fill = (id, vals) => { const s = document.getElementById(id);
+    [...new Set(vals)].filter(Boolean).sort().forEach(v => s.insertAdjacentHTML("beforeend", `<option>${esc(v)}</option>`)); };
+  fill("status", DATA.rows.map(r => r.status));
+  fill("label", DATA.rows.map(r => r.reply_label));
+  ["status", "label", "q"].forEach(id => document.getElementById(id).addEventListener("input", table));
+  table();
+  schedule();
+  setInterval(schedule, 30000);
+  document.getElementById("tab-mails").addEventListener("click", () => showTab("mails"));
+  document.getElementById("tab-chats").addEventListener("click", () => showTab("chats"));
+  document.getElementById("cq").addEventListener("input", plist);
+  loadThreads();
+}
+
+// When the queued emails go out, in the viewer's own time zone (one email per minute inside a window).
+function schedule() {
+  const todayKey = d => d.toDateString(), now = new Date(), zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const hm = d => d.toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
+  const city = tz => (tz || "?").split("/").pop().replace(/_/g, " ");
+  const sch = DATA.rows.filter(r => r.status === "scheduled" && r.send_utc)
+    .map(r => ({t: new Date(r.send_utc), tz: r.timezone || ""})).sort((a, b) => a.t - b.t);
+  const sentToday = DATA.rows.filter(r => (r.events || []).some(e => e.event === "sent" && todayKey(new Date(e.ts_utc)) === todayKey(now))).length;
+  // Windows of mails: scheduled (yellow), sent today (green) and bounced today (red). Each colour groups on its own.
+  const items = sch.map(x => ({...x, kind: "scheduled"}));
+  for (const r of DATA.rows) {
+    if (!["sent", "replied", "bounced"].includes(r.status)) continue;
+    const e = (r.events || []).find(e => e.event === "sent");
+    if (e && todayKey(new Date(e.ts_utc)) === todayKey(now))
+      items.push({t: new Date(e.ts_utc), tz: r.timezone || "", kind: r.status === "bounced" ? "bounced" : "sent"});
+  }
+  const wins = [];
+  for (const kind of ["scheduled", "sent", "bounced"]) {
+    let w = null;
+    for (const x of items.filter(i => i.kind === kind).sort((a, b) => a.t - b.t)) {
+      if (w && x.t - w.end <= 5 * 60000 && todayKey(x.t) === todayKey(w.end)) { w.end = x.t; w.n++; w.tz[x.tz] = (w.tz[x.tz] || 0) + 1; }
+      else wins.push(w = {kind, start: x.t, end: x.t, n: 1, tz: {[x.tz]: 1}});
+    }
+  }
+  wins.sort((a, b) => a.start - b.start);
+  const tomorrow = new Date(now.getTime() + 864e5);
+  const dayName = d => todayKey(d) === todayKey(now) ? "Today" : todayKey(d) === todayKey(tomorrow) ? "Tomorrow"
+    : d.toLocaleDateString([], {weekday: "long", day: "numeric", month: "short"});
+  let html = `<h2>Send schedule <span class="muted">· times in your time zone (${esc(zone)}), one email per minute</span></h2>`;
+  html += `<p class="muted">Sent today: <strong>${sentToday}</strong> · still queued: <strong>${sch.length}</strong>` +
+    (sch.length ? ` · next email ${sch[0].t < now ? "is due now" : "at <strong>" + esc(hm(sch[0].t)) + "</strong> (" + dayName(sch[0].t).toLowerCase() + ")"}` : "") + "</p>";
+  let last = "";
+  for (const w of wins.slice(0, 40)) {
+    const d = dayName(w.start);
+    if (d !== last) { html += `<div class="day">${esc(d)}</div>`; last = d; }
+    const zones = Object.entries(w.tz).sort((a, b) => b[1] - a[1]);
+    const where = zones.slice(0, 2).map(([tz]) => city(tz)).join(", ") + (zones.length > 2 ? ` +${zones.length - 2} more` : "");
+    const overdue = w.kind === "scheduled" && w.end < new Date(now.getTime() - 10 * 60000);
+    html += `<div class="win ${w.kind}"><span class="t">${esc(hm(w.start))}${w.n > 1 ? " – " + esc(hm(w.end)) : ""}</span>` +
+      `<span class="n">${w.n} ${w.kind}</span><span class="muted">${esc(where)}</span>${overdue ? '<span class="late">overdue: the runner is behind</span>' : ""}</div>`;
+  }
+  if (wins.length > 40) html += `<p class="muted">…and ${wins.length - 40} later windows.</p>`;
+  document.getElementById("sched").innerHTML = html;
+}
+
+function showTab(t) {
+  document.getElementById("view-mails").hidden = t !== "mails";
+  document.getElementById("view-chats").hidden = t !== "chats";
+  document.getElementById("tab-mails").classList.toggle("on", t === "mails");
+  document.getElementById("tab-chats").classList.toggle("on", t === "chats");
+}
+
+// ---- Conversations: the whole thread per professor who replied, with attachments ----
+async function fetchSite(path) {
+  let res = await fetch(BASE + path + "?t=" + Date.now(), {cache:"no-store"}).catch(() => null);
+  if (!res || !res.ok) res = await fetch(path, {cache:"no-store"});
+  if (!res.ok) throw new Error(path);
+  return res.json();
+}
+
+async function loadThreads() {
+  try { THREADS = await decrypt(await fetchSite("threads.enc.json"), PASS); }
+  catch (e) { THREADS = {threads: {}, generated_utc: null}; }
+  plist();
+}
+
+const lastDate = t => t.messages.length ? t.messages[t.messages.length - 1].date_utc : "";
+const fmt = d => d ? new Date(d).toLocaleString([], {dateStyle:"medium", timeStyle:"short"}) : "";
+
+// Layout (your own order and sections) lives in this browser only: localStorage, key cm_layout_v1.
+const LKEY = "cm_layout_v1";
+let LAYOUT = {sec: {}, order: {badhi: [], replied: []}, hideNeg: true};
+try { const saved = JSON.parse(localStorage.getItem(LKEY) || "{}");
+  LAYOUT = {...LAYOUT, ...saved, order: {badhi: [], replied: [], ...(saved.order || {})}, sec: saved.sec || {}}; } catch (e) {}
+const saveLayout = () => { try { localStorage.setItem(LKEY, JSON.stringify(LAYOUT)); } catch (e) {} };
+let DRAG = null;
+// Your own 1-2 line summary per professor (shown for "Baat Aage Badhi"); kept in this browser only: localStorage cm_notes_v1.
+const NKEY = "cm_notes_v1";
+let NOTES = {};
+try { NOTES = JSON.parse(localStorage.getItem(NKEY) || "{}"); } catch (e) {}
+const saveNotes = () => { try { localStorage.setItem(NKEY, JSON.stringify(NOTES)); } catch (e) {} };
+// "Baat Aage Badhi": professors you have written back to (your own mail after the first), unless you moved them yourself.
+const wroteBack = t => t.messages.filter(m => m.dir === "out").length >= 2;
+const sectionOf = x => LAYOUT.sec[x.id] || (wroteBack(x.t) ? "badhi" : "replied");
+
+function sectionItems(items, s) {
+  const list = items.filter(x => sectionOf(x) === s), ord = LAYOUT.order[s];
+  const fresh = list.filter(x => !ord.includes(x.id)).sort((a, b) => lastDate(b.t).localeCompare(lastDate(a.t)));
+  const kept = list.filter(x => ord.includes(x.id)).sort((a, b) => ord.indexOf(a.id) - ord.indexOf(b.id));
+  return [...fresh, ...kept];  // new replies appear on top, then your own order
+}
+
+function moveProf(items, id, s, refId, after) {
+  const from = sectionOf(items.find(x => x.id === id));
+  LAYOUT.order[from] = LAYOUT.order[from].filter(i => i !== id);
+  const ord = sectionItems(items, s).map(x => x.id).filter(i => i !== id);  // snapshot the shown order, then insert
+  const at = refId && ord.includes(refId) ? ord.indexOf(refId) + (after ? 1 : 0) : ord.length;
+  ord.splice(at, 0, id);
+  LAYOUT.order[s] = ord; LAYOUT.sec[id] = s;
+  saveLayout(); plist();
+}
+
+function plist() {
+  const q = document.getElementById("cq").value.toLowerCase();
+  const byId = Object.fromEntries(DATA.rows.map(r => [r.id, r]));
+  const ids = Object.keys(THREADS.threads).filter(id => byId[id]);
+  DATA.rows.filter(r => r.status === "replied" && !THREADS.threads[r.id]).forEach(r => ids.push(r.id));
+  const all = ids.map(id => ({id, r: byId[id], t: THREADS.threads[id] || {messages: []}}));
+  const items = all.filter(x => !q || [x.r.name, x.r.university, x.r.country, ...x.t.messages.map(m => m.text)].join(" ").toLowerCase().includes(q));
+  document.getElementById("chat-n").textContent = "(" + ids.length + ")";
+  document.getElementById("chat-meta").textContent = (THREADS.generated_utc
+    ? "Conversations updated " + fmt(THREADS.generated_utc) + ". New messages appear within about 5 minutes."
+    : "No conversations stored yet. They fill in on the runner's next sweep.") + " Drag professors to reorder or to move them between sections.";
+  const card = x => {
+    const n = x.t.messages.length, last = x.t.messages[n - 1];
+    return `<div class="pitem${x.id === CUR ? " on" : ""}" draggable="true" data-id="${esc(x.id)}">
+      <button class="mv" title="Move to the other section">⇄</button>
+      <b>${esc(x.r.name)}${x.r.reply_label && x.r.reply_label !== "unclear" ? `<span class="tag ${esc(x.r.reply_label)}">${esc(x.r.reply_label)}</span>` : ""}</b>
+      <small>${esc(x.r.university)} · ${esc(x.r.country)}</small>
+      <small>${n ? n + " message" + (n > 1 ? "s" : "") + " · last " + esc(fmt(last.date_utc)) + (last.dir === "in" ? " · they wrote last" : " · you wrote last") : "syncing…"}</small>
+      ${sectionOf(x) === "badhi" ? `<textarea class="note" rows="2" maxlength="500" placeholder="Where things stand (1-2 lines)…">${esc(NOTES[x.id] || "")}</textarea>` : ""}</div>`;
+  };
+  const section = (s, title, hint, shown, extra) => `<div class="sec ${s}" data-sec="${s}"><h3>${title} <span class="muted">(${shown.length})</span>${extra || ""}</h3>` +
+    (shown.map(card).join("") || `<div class="empty">${hint}</div>`) + "</div>";
+  const badhi = sectionItems(items, "badhi");
+  let replied = sectionItems(items, "replied");
+  const neg = replied.filter(x => x.r.reply_label === "negative");
+  if (LAYOUT.hideNeg) replied = replied.filter(x => x.r.reply_label !== "negative");
+  document.getElementById("plist").innerHTML =
+    section("badhi", "Baat Aage Badhi", "Professors you have written back to appear here. Drag one in to add them.", badhi) +
+    section("replied", "Replied", "No other replies.", replied,
+      neg.length ? `<label><input type="checkbox" id="hideneg"${LAYOUT.hideNeg ? " checked" : ""}> hide negative (${neg.length})</label>` : "");
+  const hn = document.getElementById("hideneg");
+  if (hn) hn.addEventListener("change", () => { LAYOUT.hideNeg = hn.checked; saveLayout(); plist(); });
+  document.querySelectorAll(".pitem textarea.note").forEach(t => {
+    const card = t.closest(".pitem");
+    t.addEventListener("click", ev => ev.stopPropagation());  // typing must not open the thread
+    t.addEventListener("focus", () => { card.draggable = false; });  // so text can be selected inside the box
+    t.addEventListener("blur", () => { card.draggable = true; });
+    t.addEventListener("input", () => { if (t.value.trim()) NOTES[card.dataset.id] = t.value; else delete NOTES[card.dataset.id]; saveNotes(); });
+  });
+  document.querySelectorAll(".pitem").forEach(el => {
+    el.addEventListener("click", () => openThread(el.dataset.id));
+    el.querySelector(".mv").addEventListener("click", ev => { ev.stopPropagation();
+      moveProf(all, el.dataset.id, sectionOf(all.find(x => x.id === el.dataset.id)) === "badhi" ? "replied" : "badhi"); });
+    el.addEventListener("dragstart", ev => { DRAG = el.dataset.id; ev.dataTransfer.effectAllowed = "move"; ev.dataTransfer.setData("text/plain", DRAG); el.classList.add("drag"); });
+    el.addEventListener("dragend", () => { DRAG = null; plist(); });
+  });
+  document.querySelectorAll(".sec").forEach(sec => {
+    const where = ev => { const it = ev.target.closest(".pitem"); if (!it || it.dataset.id === DRAG) return {it: null};
+      const b = it.getBoundingClientRect(); return {it, after: ev.clientY > b.top + b.height / 2}; };
+    sec.addEventListener("dragover", ev => { if (!DRAG) return; ev.preventDefault(); sec.classList.add("over");
+      document.querySelectorAll(".pitem.before,.pitem.after").forEach(e => e.classList.remove("before", "after"));
+      const w = where(ev); if (w.it) w.it.classList.add(w.after ? "after" : "before"); });
+    sec.addEventListener("dragleave", ev => { if (!sec.contains(ev.relatedTarget)) sec.classList.remove("over"); });
+    sec.addEventListener("drop", ev => { if (!DRAG) return; ev.preventDefault(); const w = where(ev);
+      moveProf(all, DRAG, sec.dataset.sec, w.it && w.it.dataset.id, w.after); });
+  });
+}
+
+// Split a message into the new text and the quoted history below it.
+function splitQuote(text) {
+  const lines = text.split("\n");
+  const cut = lines.findIndex((l, i) => /^>/.test(l) || /^On .{5,200}wrote:\s*$/.test(l) ||
+    (/^On .{5,200}$/.test(l) && /^\s*wrote:\s*$/.test(lines[i + 1] || "")) ||
+    /^-{2,}\s*(Original|Forwarded) message/i.test(l) || (/^From:\s/.test(l) && /^(Sent|Date):\s/.test(lines[i + 1] || "")));
+  return cut < 0 ? [text, ""] : [lines.slice(0, cut).join("\n").trimEnd(), lines.slice(cut).join("\n")];
+}
+
+const size = n => n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB";
+
+function openThread(id) {
+  CUR = id;
+  const r = DATA.rows.find(x => x.id === id), t = THREADS.threads[id] || {messages: []};
+  document.querySelectorAll(".pitem").forEach(el => el.classList.toggle("on", el.dataset.id === id));
+  document.getElementById("thread").innerHTML = `<h2>${esc(r.name)}</h2>
+    <p class="muted">${esc(r.university)} · ${esc(r.country)}${r.reply_label ? " · " + esc(r.reply_label) : ""}</p>` +
+    (NOTES[id] ? `<div class="note-view">${esc(NOTES[id])}</div>` : "") +
+    (t.messages.length ? t.messages.map((m, i) => {
+      const [main, quoted] = splitQuote(m.text || "");
+      return `<div class="msg ${m.dir}">
+        <div class="hd">${m.dir === "in" ? esc(m.from) : "You"} · ${esc(fmt(m.date_utc))}</div>
+        ${i === 0 || m.subject !== t.messages[i - 1].subject ? `<div class="subj">${esc(m.subject)}</div>` : ""}
+        <pre>${esc(main || "(no text)")}</pre>
+        ${quoted ? `<details><summary>Show quoted text</summary><pre>${esc(quoted)}</pre></details>` : ""}
+        ${(m.atts || []).length ? `<div class="atts">${m.atts.map(a => a.sha
+          ? `<button class="att" data-sha="${esc(a.sha)}">⬇ ${esc(a.name)} (${size(a.size)})</button>`
+          : `<span class="att off">${esc(a.name)} (${size(a.size)}) · ${esc(a.note || "not stored")}</span>`).join("")}</div>` : ""}
+      </div>`; }).join("") : '<p class="muted">The conversation has not been synced yet.</p>');
+  document.querySelectorAll("#thread button.att").forEach(b => b.addEventListener("click", () => download(b)));
+}
+
+// Attachments stay encrypted until clicked, then are saved as a file (never opened in the page).
+async function download(btn) {
+  const label = btn.textContent; btn.textContent = "Decrypting…";
+  try {
+    const o = await decrypt(await fetchSite("att/" + btn.dataset.sha + ".json"), PASS);
+    const url = URL.createObjectURL(new Blob([b64(o.data)], {type: "application/octet-stream"}));
+    const a = Object.assign(document.createElement("a"), {href: url, download: o.name});
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+  } catch (e) { alert("Could not open this attachment."); }
+  btn.textContent = label;
+}
+
+function table() {
+  const st = document.getElementById("status").value, lb = document.getElementById("label").value;
+  const q = document.getElementById("q").value.toLowerCase();
+  const rows = DATA.rows.filter(r => (!st || r.status === st) && (!lb || r.reply_label === lb) &&
+    (!q || [r.name, r.university, r.country, r.env_domain].join(" ").toLowerCase().includes(q)));
+  document.getElementById("rows").innerHTML = rows.map(r => `
+    <tr class="item" data-id="${esc(r.id)}">
+      <td>${esc(r.name)}</td><td>${esc(r.university)}</td><td>${esc(r.country)}</td><td>${esc(r.env_domain)}</td>
+      <td class="st-${esc(r.status)}">${esc(r.status)}</td><td>${esc(r.reply_label || "")}</td>
+      <td>${esc((r.send_local || "").replace("T", " ").slice(0, 16))}</td><td>${esc((r.send_utc || "").replace("T", " ").slice(0, 16))}</td>
+    </tr>
+    <tr class="detail" data-for="${esc(r.id)}" hidden><td colspan="8">
+      <p><strong>${esc(r.subject)}</strong></p><pre>${esc(r.body)}</pre>
+      <p class="muted">${(r.events || []).map(e => `${esc(e.event)}: ${esc(e.ts_utc)} UTC / ${esc(e.ts_local)} local${e.detail ? " (" + esc(e.detail) + ")" : ""}`).join("<br>")}</p>
+    </td></tr>`).join("");
+  document.querySelectorAll("tr.item").forEach(tr => tr.addEventListener("click", () => {
+    const d = document.querySelector(`tr.detail[data-for="${tr.dataset.id}"]`); d.hidden = !d.hidden; }));
+}
+</script>
+</body>
+</html>
