@@ -6,3 +6,4 @@
 {"id": "DRY-H0018", "event": "scheduled", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T17:43:42+01:00", "detail": "send_local=2026-11-29T17:50:00+01:00"}
 {"id": "DRY-H0001", "event": "dry_run_sent", "ts_utc": "2026-11-29T16:48:04Z", "ts_local": "2026-11-29T16:48:04+00:00", "detail": "sent to the dry-run address"}
 {"id": "DRY-H0003", "event": "dry_run_sent", "ts_utc": "2026-11-29T16:49:02Z", "ts_local": "2026-11-29T19:49:02+03:00", "detail": "sent to the dry-run address"}
+{"id": "DRY-H0018", "event": "dry_run_sent", "ts_utc": "2026-11-29T16:50:02Z", "ts_local": "2026-11-29T17:50:02+01:00", "detail": "sent to the dry-run address"}
