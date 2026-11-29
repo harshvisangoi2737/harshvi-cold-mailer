@@ -1,0 +1,6 @@
+{"id": "DRY-H0001", "event": "queued", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T16:43:42+00:00", "detail": "sha256=0a9e50a4674c"}
+{"id": "DRY-H0003", "event": "queued", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T19:43:42+03:00", "detail": "sha256=0feaf24e633b"}
+{"id": "DRY-H0018", "event": "queued", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T17:43:42+01:00", "detail": "sha256=f3f72c7c50ae"}
+{"id": "DRY-H0001", "event": "scheduled", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T16:43:42+00:00", "detail": "send_local=2026-11-29T16:48:00+00:00"}
+{"id": "DRY-H0003", "event": "scheduled", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T19:43:42+03:00", "detail": "send_local=2026-11-29T19:49:00+03:00"}
+{"id": "DRY-H0018", "event": "scheduled", "ts_utc": "2026-11-29T16:43:42Z", "ts_local": "2026-11-29T17:43:42+01:00", "detail": "send_local=2026-11-29T17:50:00+01:00"}

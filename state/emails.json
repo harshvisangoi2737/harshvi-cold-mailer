@@ -1,0 +1,110 @@
+[
+ {
+  "id": "DRY-H0001",
+  "events": [
+   {
+    "event": "queued",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T16:43:42+00:00",
+    "detail": "sha256=0a9e50a4674c"
+   },
+   {
+    "event": "scheduled",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T16:43:42+00:00",
+    "detail": "send_local=2026-11-29T16:48:00+00:00"
+   }
+  ],
+  "name": "M Rule",
+  "university": "University of Bristol",
+  "country": "GB",
+  "env_domain": "artificial intelligence",
+  "tier": "A",
+  "subject": "Interested in artificial intelligence",
+  "body": "Dear Dr. Rule,\n\nI hope you are doing well. I am Harshvi Sangoi, a second-year B.S. Chemistry student at IIT Bombay with a minor in Artificial Intelligence and Data Science (CPI 8.56). I am writing because I would like to work with you on artificial intelligence.\n\nFor the Smart India Hackathon, I lead a six-member team building a wake-word detector that runs entirely on-device. We are compressing a DS-CNN with int8 quantization in TFLite Micro to fit in 256 KB of RAM, and training it on self-recorded audio with noise, pitch and speed augmentation.\n\nI would be grateful for a chance to contribute to your group's research, and I am happy to start with any small task that would be useful to you.\n\nMy resume is attached. Thank you for your time.\n\nWarm regards,\nHarshvi Sangoi\nB.S. Chemistry, Minor in Artificial Intelligence and Data Science\nIndian Institute of Technology Bombay\n",
+  "attachment": "Harshvi_Sangoi_Resume.pdf",
+  "sha256": "0a9e50a4674cea486b3c40cb98a83d28620e8fbd93b1aa7df9583ebbfdf699a5",
+  "timezone": "Europe/London",
+  "queue_index": 900001,
+  "slot_utc": "2026-11-29T16:48:00Z",
+  "send_utc": "2026-11-29T16:48:00Z",
+  "send_local": "2026-11-29T16:48:00+00:00",
+  "status": "scheduled",
+  "reply_label": "",
+  "issue": null,
+  "position": 0,
+  "dry_run": true
+ },
+ {
+  "id": "DRY-H0003",
+  "events": [
+   {
+    "event": "queued",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T19:43:42+03:00",
+    "detail": "sha256=0feaf24e633b"
+   },
+   {
+    "event": "scheduled",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T19:43:42+03:00",
+    "detail": "send_local=2026-11-29T19:49:00+03:00"
+   }
+  ],
+  "name": "Shuyu Sun",
+  "university": "King Abdullah University of Science and Technology",
+  "country": "SA",
+  "env_domain": "Protein Design & Biomolecular ML",
+  "tier": "A",
+  "subject": "Interested in machine learning for molecular simulation",
+  "body": "Dear Dr. Sun,\n\nI hope you are doing well. I am Harshvi Sangoi, a second-year B.S. Chemistry student at IIT Bombay with a minor in Artificial Intelligence and Data Science (CPI 8.56). I am writing because I would like to work with you on machine learning for molecular simulation.\n\nIn an ongoing course project with Prof. Amber Jain, I am studying non-adiabatic dynamics: how coupling between potential energy surfaces drives transitions between electronic states beyond the Born-Oppenheimer picture. It has made me want to learn how machine learning can help model such systems.\n\nI would be grateful for a chance to contribute to your group's research, and I am happy to start with any small task that would be useful to you.\n\nMy resume is attached. Thank you for your time.\n\nWarm regards,\nHarshvi Sangoi\nB.S. Chemistry, Minor in Artificial Intelligence and Data Science\nIndian Institute of Technology Bombay\n",
+  "attachment": "Harshvi_Sangoi_Resume.pdf",
+  "sha256": "0feaf24e633ba1d3cf9ee41d7915f84c30f177301c7dbb56eb931022cb48bb5d",
+  "timezone": "Asia/Riyadh",
+  "queue_index": 900002,
+  "slot_utc": "2026-11-29T16:48:00Z",
+  "send_utc": "2026-11-29T16:49:00Z",
+  "send_local": "2026-11-29T19:49:00+03:00",
+  "status": "scheduled",
+  "reply_label": "",
+  "issue": null,
+  "position": 1,
+  "dry_run": true
+ },
+ {
+  "id": "DRY-H0018",
+  "events": [
+   {
+    "event": "queued",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T17:43:42+01:00",
+    "detail": "sha256=f3f72c7c50ae"
+   },
+   {
+    "event": "scheduled",
+    "ts_utc": "2026-11-29T16:43:42Z",
+    "ts_local": "2026-11-29T17:43:42+01:00",
+    "detail": "send_local=2026-11-29T17:50:00+01:00"
+   }
+  ],
+  "name": "Lars Heinke",
+  "university": "Karlsruhe Institute of Technology",
+  "country": "DE",
+  "env_domain": "AI for Materials Discovery",
+  "tier": "A",
+  "subject": "Interested in machine learning for materials discovery",
+  "body": "Dear Dr. Heinke,\n\nI hope you are doing well. I am Harshvi Sangoi, a second-year B.S. Chemistry student at IIT Bombay with a minor in Artificial Intelligence and Data Science (CPI 8.56). I am writing because I would like to work with you on machine learning for materials discovery.\n\nI do not have project experience in machine learning for materials discovery yet, but it brings together the two things I study, chemistry and data science, and I would like to learn it properly by working on a real problem. I work in Python with PyTorch, scikit-learn and Pandas, and I am currently taking Data Analysis for Chemists and AI and Data Science.\n\nI would be grateful for a chance to contribute to your group's research, and I am happy to start with any small task that would be useful to you.\n\nMy resume is attached. Thank you for your time.\n\nWarm regards,\nHarshvi Sangoi\nB.S. Chemistry, Minor in Artificial Intelligence and Data Science\nIndian Institute of Technology Bombay\n",
+  "attachment": "Harshvi_Sangoi_Resume.pdf",
+  "sha256": "f3f72c7c50ae7f917d5313eaa0def37ba59340c609489ab63cec3de420f1a28a",
+  "timezone": "Europe/Berlin",
+  "queue_index": 900003,
+  "slot_utc": "2026-11-29T16:48:00Z",
+  "send_utc": "2026-11-29T16:50:00Z",
+  "send_local": "2026-11-29T17:50:00+01:00",
+  "status": "scheduled",
+  "reply_label": "",
+  "issue": null,
+  "position": 2,
+  "dry_run": true
+ }
+]
