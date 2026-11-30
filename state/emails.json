@@ -8225,6 +8225,12 @@
     "ts_utc": "2026-11-30T14:42:02Z",
     "ts_local": "2026-11-30T08:42:02-06:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-11-30T18:25:12Z",
+    "ts_local": "2026-11-30T12:25:12-06:00",
+    "detail": ""
    }
   ],
   "name": "Kuan-Hao Huang",
@@ -8241,9 +8247,9 @@
   "slot_utc": "2026-11-30T14:30:00Z",
   "send_utc": "2026-11-30T14:42:00Z",
   "send_local": "2026-11-30T08:42:00-06:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 9
  },
  {
   "id": "H0201",
