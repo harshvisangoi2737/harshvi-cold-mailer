@@ -3237,6 +3237,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-30T00:51:09+08:00",
     "detail": "send_local=2026-11-30T08:36:00+08:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-11-30T00:36:02Z",
+    "ts_local": "2026-11-30T08:36:02+08:00",
+    "detail": ""
    }
   ],
   "name": "Yang You",
@@ -3253,7 +3259,7 @@
   "slot_utc": "2026-11-30T00:30:00Z",
   "send_utc": "2026-11-30T00:36:00Z",
   "send_local": "2026-11-30T08:36:00+08:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
