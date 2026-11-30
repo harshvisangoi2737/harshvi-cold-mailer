@@ -15041,6 +15041,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-30T03:21:09+10:30",
     "detail": "send_local=2026-12-01T08:34:00+10:30"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-11-30T22:04:01Z",
+    "ts_local": "2026-12-01T08:34:01+10:30",
+    "detail": ""
    }
   ],
   "name": "Mark Jenkinson",
@@ -15057,7 +15063,7 @@
   "slot_utc": "2026-11-30T22:00:00Z",
   "send_utc": "2026-11-30T22:04:00Z",
   "send_local": "2026-12-01T08:34:00+10:30",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
