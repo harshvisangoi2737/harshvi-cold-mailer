@@ -12529,6 +12529,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T11:51:09-05:00",
     "detail": "send_local=2026-12-01T09:02:00-05:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-01T14:02:02Z",
+    "ts_local": "2026-12-01T09:02:02-05:00",
+    "detail": ""
    }
   ],
   "name": "Gerald Penn",
@@ -12545,7 +12551,7 @@
   "slot_utc": "2026-12-01T13:30:00Z",
   "send_utc": "2026-12-01T14:02:00Z",
   "send_local": "2026-12-01T09:02:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
