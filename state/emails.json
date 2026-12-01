@@ -15103,6 +15103,12 @@
     "ts_utc": "2026-12-01T14:39:02Z",
     "ts_local": "2026-12-01T08:39:02-06:00",
     "detail": ""
+   },
+   {
+    "event": "bounced",
+    "ts_utc": "2026-12-01T14:49:47Z",
+    "ts_local": "2026-12-01T08:49:47-06:00",
+    "detail": ""
    }
   ],
   "name": "Kevin Tian",
@@ -15119,8 +15125,8 @@
   "slot_utc": "2026-12-01T14:30:00Z",
   "send_utc": "2026-12-01T14:39:00Z",
   "send_local": "2026-12-01T08:39:00-06:00",
-  "status": "sent",
-  "reply_label": "",
+  "status": "bounced",
+  "reply_label": "bounce",
   "issue": null
  },
  {
