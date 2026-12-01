@@ -21177,6 +21177,12 @@
     "ts_utc": "2026-12-01T22:03:02Z",
     "ts_local": "2026-12-02T08:33:02+10:30",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-01T22:30:08Z",
+    "ts_local": "2026-12-02T09:00:08+10:30",
+    "detail": ""
    }
   ],
   "name": "Xin Yu",
@@ -21194,7 +21200,7 @@
   "send_utc": "2026-12-01T22:03:00Z",
   "send_local": "2026-12-02T08:33:00+10:30",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
