@@ -17581,6 +17581,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-30T01:51:09+09:00",
     "detail": "send_local=2026-12-02T08:32:00+09:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-01T23:32:02Z",
+    "ts_local": "2026-12-02T08:32:02+09:00",
+    "detail": ""
    }
   ],
   "name": "Seunghoon Hong",
@@ -17597,7 +17603,7 @@
   "slot_utc": "2026-12-01T23:30:00Z",
   "send_utc": "2026-12-01T23:32:00Z",
   "send_local": "2026-12-02T08:32:00+09:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
