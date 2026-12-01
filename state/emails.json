@@ -11317,6 +11317,12 @@
     "ts_utc": "2026-12-01T07:40:02Z",
     "ts_local": "2026-12-01T08:40:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-01T08:05:36Z",
+    "ts_local": "2026-12-01T09:05:36+01:00",
+    "detail": ""
    }
   ],
   "name": "Jeremy O. Richardson",
@@ -11333,9 +11339,9 @@
   "slot_utc": "2026-12-01T07:30:00Z",
   "send_utc": "2026-12-01T07:40:00Z",
   "send_local": "2026-12-01T08:40:00+01:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 16
  },
  {
   "id": "H0287",
