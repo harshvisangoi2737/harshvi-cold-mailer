@@ -13315,6 +13315,12 @@
     "ts_utc": "2026-12-01T07:53:02Z",
     "ts_local": "2026-12-01T08:53:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-01T08:00:08Z",
+    "ts_local": "2026-12-01T09:00:08+01:00",
+    "detail": ""
    }
   ],
   "name": "Raquel Fernández",
@@ -13332,7 +13338,7 @@
   "send_utc": "2026-12-01T07:53:00Z",
   "send_local": "2026-12-01T08:53:00+01:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
