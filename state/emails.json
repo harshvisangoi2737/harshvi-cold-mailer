@@ -14745,6 +14745,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T22:21:09+05:30",
     "detail": "send_local=2026-12-01T08:31:00+05:30"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-01T03:01:02Z",
+    "ts_local": "2026-12-01T08:31:02+05:30",
+    "detail": ""
    }
   ],
   "name": "Nagasuma R Chandra",
@@ -14761,7 +14767,7 @@
   "slot_utc": "2026-12-01T03:00:00Z",
   "send_utc": "2026-12-01T03:01:00Z",
   "send_local": "2026-12-01T08:31:00+05:30",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
