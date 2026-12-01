@@ -15863,6 +15863,12 @@
     "ts_utc": "2026-12-01T14:29:02Z",
     "ts_local": "2026-12-01T09:29:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-01T14:42:08Z",
+    "ts_local": "2026-12-01T09:42:08-05:00",
+    "detail": ""
    }
   ],
   "name": "Frank Gu",
@@ -15880,7 +15886,7 @@
   "send_utc": "2026-12-01T14:29:00Z",
   "send_local": "2026-12-01T09:29:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
