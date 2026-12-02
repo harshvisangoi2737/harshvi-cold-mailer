@@ -18409,6 +18409,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T19:51:09+03:00",
     "detail": "send_local=2026-12-02T08:30:00+03:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-02T05:30:04Z",
+    "ts_local": "2026-12-02T08:30:04+03:00",
+    "detail": ""
    }
   ],
   "name": "Jesper N. Tegner",
@@ -18425,7 +18431,7 @@
   "slot_utc": "2026-12-02T05:30:00Z",
   "send_utc": "2026-12-02T05:30:00Z",
   "send_local": "2026-12-02T08:30:00+03:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
