@@ -18605,6 +18605,12 @@
     "ts_utc": "2026-12-02T00:54:08Z",
     "ts_local": "2026-12-02T08:54:08+08:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-02T22:01:26Z",
+    "ts_local": "2026-12-03T06:01:26+08:00",
+    "detail": ""
    }
   ],
   "name": "Min-Yen Kan",
@@ -18621,9 +18627,9 @@
   "slot_utc": "2026-12-02T00:30:00Z",
   "send_utc": "2026-12-02T00:37:00Z",
   "send_local": "2026-12-02T08:37:00+08:00",
-  "status": "sent",
-  "reply_label": "auto_reply",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 34
  },
  {
   "id": "H0456",
