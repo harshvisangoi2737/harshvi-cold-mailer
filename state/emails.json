@@ -17197,6 +17197,12 @@
     "ts_utc": "2026-12-02T13:32:02Z",
     "ts_local": "2026-12-02T08:32:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-02T15:39:10Z",
+    "ts_local": "2026-12-02T10:39:10-05:00",
+    "detail": ""
    }
   ],
   "name": "Oleksandr Voznyy",
@@ -17213,9 +17219,9 @@
   "slot_utc": "2026-12-02T13:30:00Z",
   "send_utc": "2026-12-02T13:32:00Z",
   "send_local": "2026-12-02T08:32:00-05:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 30
  },
  {
   "id": "H0422",
