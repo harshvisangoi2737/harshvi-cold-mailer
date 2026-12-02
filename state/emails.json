@@ -23723,6 +23723,12 @@
     "ts_utc": "2026-12-02T15:38:02Z",
     "ts_local": "2026-12-02T08:38:02-07:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-02T17:49:52Z",
+    "ts_local": "2026-12-02T10:49:52-07:00",
+    "detail": ""
    }
   ],
   "name": "Andrew I. Jirasek",
@@ -23739,9 +23745,9 @@
   "slot_utc": "2026-12-02T15:30:00Z",
   "send_utc": "2026-12-02T15:38:00Z",
   "send_local": "2026-12-02T08:38:00-07:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 32
  },
  {
   "id": "H0582",
