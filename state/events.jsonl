@@ -4345,3 +4345,4 @@
 {"id": "H0787", "event": "sent", "ts_utc": "2026-12-02T21:38:02Z", "ts_local": "2026-12-03T08:38:02+11:00", "detail": ""}
 {"id": "H0801", "event": "sent", "ts_utc": "2026-12-02T22:00:04Z", "ts_local": "2026-12-03T08:30:04+10:30", "detail": ""}
 {"id": "H0801", "event": "sent_copy_failed", "ts_utc": "2026-12-02T22:00:04Z", "ts_local": "2026-12-03T08:30:04+10:30", "detail": "abort"}
+{"id": "H0717", "event": "replied", "ts_utc": "2026-12-02T22:00:09Z", "ts_local": "2026-12-03T09:00:09+11:00", "detail": ""}
