@@ -18209,6 +18209,12 @@
     "ts_utc": "2026-12-01T23:34:02Z",
     "ts_local": "2026-12-02T08:34:02+09:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-02T00:54:08Z",
+    "ts_local": "2026-12-02T09:54:08+09:00",
+    "detail": ""
    }
   ],
   "name": "Ko Nishino",
@@ -18225,9 +18231,9 @@
   "slot_utc": "2026-12-01T23:30:00Z",
   "send_utc": "2026-12-01T23:34:00Z",
   "send_local": "2026-12-02T08:34:00+09:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 21
  },
  {
   "id": "H0453",
@@ -18317,6 +18323,12 @@
     "ts_utc": "2026-12-02T00:37:02Z",
     "ts_local": "2026-12-02T08:37:02+08:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T00:54:08Z",
+    "ts_local": "2026-12-02T08:54:08+08:00",
+    "detail": ""
    }
   ],
   "name": "Min-Yen Kan",
@@ -18334,7 +18346,7 @@
   "send_utc": "2026-12-02T00:37:00Z",
   "send_local": "2026-12-02T08:37:00+08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
