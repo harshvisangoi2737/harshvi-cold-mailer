@@ -20989,6 +20989,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T08:51:09-08:00",
     "detail": "send_local=2026-12-02T08:39:00-08:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-02T16:39:02Z",
+    "ts_local": "2026-12-02T08:39:02-08:00",
+    "detail": ""
    }
   ],
   "name": "Brandi Michelle Cossairt",
@@ -21005,7 +21011,7 @@
   "slot_utc": "2026-12-02T16:30:00Z",
   "send_utc": "2026-12-02T16:39:00Z",
   "send_local": "2026-12-02T08:39:00-08:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
