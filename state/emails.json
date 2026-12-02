@@ -28233,6 +28233,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-30T01:51:09+09:00",
     "detail": "send_local=2026-12-03T08:37:00+09:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-02T23:37:02Z",
+    "ts_local": "2026-12-03T08:37:02+09:00",
+    "detail": ""
    }
   ],
   "name": "Junwon Choi",
@@ -28249,7 +28255,7 @@
   "slot_utc": "2026-12-02T23:30:00Z",
   "send_utc": "2026-12-02T23:37:00Z",
   "send_local": "2026-12-03T08:37:00+09:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
