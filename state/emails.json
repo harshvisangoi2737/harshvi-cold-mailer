@@ -23149,6 +23149,12 @@
     "ts_utc": "2026-12-02T07:53:02Z",
     "ts_local": "2026-12-02T08:53:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T07:54:08Z",
+    "ts_local": "2026-12-02T08:54:08+01:00",
+    "detail": ""
    }
   ],
   "name": "Jennifer L. M. Rupp",
@@ -23166,7 +23172,7 @@
   "send_utc": "2026-12-02T07:53:00Z",
   "send_local": "2026-12-02T08:53:00+01:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
