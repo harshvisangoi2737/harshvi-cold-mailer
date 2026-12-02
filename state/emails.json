@@ -22505,6 +22505,12 @@
     "ts_utc": "2026-12-02T07:51:02Z",
     "ts_local": "2026-12-02T08:51:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-02T09:39:21Z",
+    "ts_local": "2026-12-02T10:39:21+01:00",
+    "detail": ""
    }
   ],
   "name": "Serge J. Belongie",
@@ -22521,9 +22527,9 @@
   "slot_utc": "2026-12-02T07:30:00Z",
   "send_utc": "2026-12-02T07:51:00Z",
   "send_local": "2026-12-02T08:51:00+01:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 25
  },
  {
   "id": "H0564",
