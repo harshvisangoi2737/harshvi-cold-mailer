@@ -22899,6 +22899,12 @@
     "ts_utc": "2026-12-02T16:43:02Z",
     "ts_local": "2026-12-02T08:43:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T16:51:09Z",
+    "ts_local": "2026-12-02T08:51:09-08:00",
+    "detail": ""
    }
   ],
   "name": "Su-In Lee",
@@ -22916,7 +22922,7 @@
   "send_utc": "2026-12-02T16:43:00Z",
   "send_local": "2026-12-02T08:43:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -23585,6 +23591,12 @@
     "ts_utc": "2026-12-02T16:47:02Z",
     "ts_local": "2026-12-02T08:47:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T16:51:09Z",
+    "ts_local": "2026-12-02T08:51:09-08:00",
+    "detail": ""
    }
   ],
   "name": "Daniel Jurafsky",
@@ -23602,7 +23614,7 @@
   "send_utc": "2026-12-02T16:47:00Z",
   "send_local": "2026-12-02T08:47:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
