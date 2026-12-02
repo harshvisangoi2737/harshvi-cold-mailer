@@ -16945,6 +16945,12 @@
     "ts_utc": "2026-12-02T13:31:02Z",
     "ts_local": "2026-12-02T08:31:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T14:38:10Z",
+    "ts_local": "2026-12-02T09:38:10-05:00",
+    "detail": ""
    }
   ],
   "name": "Xunrong Luo",
@@ -16962,7 +16968,7 @@
   "send_utc": "2026-12-02T13:31:00Z",
   "send_local": "2026-12-02T08:31:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -17265,6 +17271,12 @@
     "ts_utc": "2026-12-02T13:34:02Z",
     "ts_local": "2026-12-02T08:34:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T14:38:10Z",
+    "ts_local": "2026-12-02T09:38:10-05:00",
+    "detail": ""
    }
   ],
   "name": "Zachary W. Ulissi",
@@ -17282,7 +17294,7 @@
   "send_utc": "2026-12-02T13:34:00Z",
   "send_local": "2026-12-02T08:34:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -20077,6 +20089,12 @@
     "ts_utc": "2026-12-02T13:48:02Z",
     "ts_local": "2026-12-02T08:48:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-02T14:38:10Z",
+    "ts_local": "2026-12-02T09:38:10-05:00",
+    "detail": ""
    }
   ],
   "name": "Shina Caroline Lynn Kamerlin",
@@ -20094,7 +20112,7 @@
   "send_utc": "2026-12-02T13:48:00Z",
   "send_local": "2026-12-02T08:48:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
