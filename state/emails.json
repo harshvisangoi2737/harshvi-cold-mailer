@@ -26703,6 +26703,12 @@
     "ts_utc": "2026-12-03T07:37:02Z",
     "ts_local": "2026-12-03T08:37:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-03T07:55:09Z",
+    "ts_local": "2026-12-03T08:55:09+01:00",
+    "detail": ""
    }
   ],
   "name": "Ekaterina Shutova",
@@ -26720,7 +26726,7 @@
   "send_utc": "2026-12-03T07:37:00Z",
   "send_local": "2026-12-03T08:37:00+01:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -31497,6 +31503,12 @@
     "ts_utc": "2026-12-03T07:54:02Z",
     "ts_local": "2026-12-03T08:54:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-03T07:55:09Z",
+    "ts_local": "2026-12-03T08:55:09+01:00",
+    "detail": ""
    }
   ],
   "name": "Marcel Worring",
@@ -31514,7 +31526,7 @@
   "send_utc": "2026-12-03T07:54:00Z",
   "send_local": "2026-12-03T08:54:00+01:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
