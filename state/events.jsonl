@@ -4504,3 +4504,5 @@
 {"id": "H0791", "event": "sent", "ts_utc": "2026-12-03T14:21:02Z", "ts_local": "2026-12-03T09:21:02-05:00", "detail": ""}
 {"id": "H0792", "event": "sent", "ts_utc": "2026-12-03T14:22:02Z", "ts_local": "2026-12-03T09:22:02-05:00", "detail": ""}
 {"id": "H0794", "event": "sent", "ts_utc": "2026-12-03T14:23:02Z", "ts_local": "2026-12-03T09:23:02-05:00", "detail": ""}
+{"id": "H0610", "event": "sent", "ts_utc": "2026-12-03T14:30:05Z", "ts_local": "2026-12-03T08:30:05-06:00", "detail": ""}
+{"id": "H0610", "event": "sent_copy_failed", "ts_utc": "2026-12-03T14:30:05Z", "ts_local": "2026-12-03T08:30:05-06:00", "detail": "TimeoutError"}
