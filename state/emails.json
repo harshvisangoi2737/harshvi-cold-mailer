@@ -29309,6 +29309,12 @@
     "ts_utc": "2026-12-03T13:58:02Z",
     "ts_local": "2026-12-03T08:58:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-03T14:42:09Z",
+    "ts_local": "2026-12-03T09:42:09-05:00",
+    "detail": ""
    }
   ],
   "name": "Nicolas Papernot",
@@ -29326,7 +29332,7 @@
   "send_utc": "2026-12-03T13:58:00Z",
   "send_local": "2026-12-03T08:58:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
