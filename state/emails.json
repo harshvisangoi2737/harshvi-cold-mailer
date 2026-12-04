@@ -38875,6 +38875,12 @@
     "ts_utc": "2026-12-04T08:44:02Z",
     "ts_local": "2026-12-04T08:44:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-04T23:13:51Z",
+    "ts_local": "2026-12-04T23:13:51+00:00",
+    "detail": ""
    }
   ],
   "name": "Jiankang Deng",
@@ -38891,9 +38897,9 @@
   "slot_utc": "2026-12-04T08:30:00Z",
   "send_utc": "2026-12-04T08:44:00Z",
   "send_local": "2026-12-04T08:44:00+00:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 49
  },
  {
   "id": "H0957",
