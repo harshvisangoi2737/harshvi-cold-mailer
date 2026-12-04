@@ -39131,6 +39131,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T16:51:09+00:00",
     "detail": "send_local=2026-12-04T08:46:00+00:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-04T08:46:03Z",
+    "ts_local": "2026-12-04T08:46:03+00:00",
+    "detail": ""
    }
   ],
   "name": "Erwin Reisner",
@@ -39147,7 +39153,7 @@
   "slot_utc": "2026-12-04T08:30:00Z",
   "send_utc": "2026-12-04T08:46:00Z",
   "send_local": "2026-12-04T08:46:00+00:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
