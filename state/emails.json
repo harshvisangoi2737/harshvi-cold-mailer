@@ -33303,6 +33303,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T16:51:09+00:00",
     "detail": "send_local=2026-12-04T08:31:00+00:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-04T08:31:02Z",
+    "ts_local": "2026-12-04T08:31:02+00:00",
+    "detail": ""
    }
   ],
   "name": "Lourdes Agapito",
@@ -33319,7 +33325,7 @@
   "slot_utc": "2026-12-04T08:30:00Z",
   "send_utc": "2026-12-04T08:31:00Z",
   "send_local": "2026-12-04T08:31:00+00:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
