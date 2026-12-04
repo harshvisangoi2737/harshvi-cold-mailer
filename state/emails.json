@@ -33537,6 +33537,12 @@
     "ts_utc": "2026-12-03T23:32:02Z",
     "ts_local": "2026-12-04T08:32:02+09:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-04T08:56:48Z",
+    "ts_local": "2026-12-04T17:56:48+09:00",
+    "detail": ""
    }
   ],
   "name": "Byung-Jun Lee",
@@ -33553,9 +33559,9 @@
   "slot_utc": "2026-12-03T23:30:00Z",
   "send_utc": "2026-12-03T23:32:00Z",
   "send_local": "2026-12-04T08:32:00+09:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 45
  },
  {
   "id": "H0827",
