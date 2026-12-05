@@ -27893,6 +27893,12 @@
     "ts_utc": "2026-12-03T07:40:02Z",
     "ts_local": "2026-12-03T08:40:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-05T08:57:11Z",
+    "ts_local": "2026-12-05T09:57:11+01:00",
+    "detail": ""
    }
   ],
   "name": "Wolfgang Wenzel",
@@ -27909,9 +27915,9 @@
   "slot_utc": "2026-12-03T07:30:00Z",
   "send_utc": "2026-12-03T07:40:00Z",
   "send_local": "2026-12-03T08:40:00+01:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 52
  },
  {
   "id": "H0685",
