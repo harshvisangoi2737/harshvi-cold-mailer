@@ -15069,6 +15069,12 @@
     "ts_utc": "2026-12-01T08:58:02Z",
     "ts_local": "2026-12-01T08:58:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-05T03:59:39Z",
+    "ts_local": "2026-12-05T03:59:39+00:00",
+    "detail": ""
    }
   ],
   "name": "Mohammad Abdulaziz",
@@ -15085,9 +15091,9 @@
   "slot_utc": "2026-12-01T08:30:00Z",
   "send_utc": "2026-12-01T08:58:00Z",
   "send_local": "2026-12-01T08:58:00+00:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 51
  },
  {
   "id": "H0370",
