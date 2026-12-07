@@ -43631,6 +43631,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T19:51:09+03:00",
     "detail": "send_local=2026-12-07T08:30:00+03:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-07T05:30:03Z",
+    "ts_local": "2026-12-07T08:30:03+03:00",
+    "detail": ""
    }
   ],
   "name": "György Székely",
@@ -43647,7 +43653,7 @@
   "slot_utc": "2026-12-07T05:30:00Z",
   "send_utc": "2026-12-07T05:30:00Z",
   "send_local": "2026-12-07T08:30:00+03:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
