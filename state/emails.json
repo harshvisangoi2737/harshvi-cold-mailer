@@ -38573,6 +38573,12 @@
     "ts_utc": "2026-12-04T16:48:02Z",
     "ts_local": "2026-12-04T08:48:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-07T22:58:30Z",
+    "ts_local": "2026-12-07T14:58:30-08:00",
+    "detail": ""
    }
   ],
   "name": "Samuel M. Blau",
@@ -38589,9 +38595,9 @@
   "slot_utc": "2026-12-04T16:30:00Z",
   "send_utc": "2026-12-04T16:48:00Z",
   "send_local": "2026-12-04T08:48:00-08:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 60
  },
  {
   "id": "H0949",
