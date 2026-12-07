@@ -46801,6 +46801,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-30T00:51:09+08:00",
     "detail": "send_local=2026-12-07T08:59:00+08:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-07T00:59:01Z",
+    "ts_local": "2026-12-07T08:59:01+08:00",
+    "detail": ""
    }
   ],
   "name": "Jian Zhang",
@@ -46817,7 +46823,7 @@
   "slot_utc": "2026-12-07T00:30:00Z",
   "send_utc": "2026-12-07T00:59:00Z",
   "send_local": "2026-12-07T08:59:00+08:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
