@@ -4993,3 +4993,5 @@
 {"id": "H1224", "event": "sent", "ts_utc": "2026-12-07T22:01:08Z", "ts_local": "2026-12-08T08:31:08+10:30", "detail": ""}
 {"id": "H1302", "event": "sent", "ts_utc": "2026-12-07T22:02:02Z", "ts_local": "2026-12-08T08:32:02+10:30", "detail": ""}
 {"id": "H1350", "event": "sent", "ts_utc": "2026-12-07T22:03:02Z", "ts_local": "2026-12-08T08:33:02+10:30", "detail": ""}
+{"id": "H1380", "event": "sent", "ts_utc": "2026-12-07T22:30:04Z", "ts_local": "2026-12-08T08:30:04+10:00", "detail": ""}
+{"id": "H1380", "event": "sent_copy_failed", "ts_utc": "2026-12-07T22:30:04Z", "ts_local": "2026-12-08T08:30:04+10:00", "detail": "abort"}
