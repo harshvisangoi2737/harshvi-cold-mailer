@@ -45015,6 +45015,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T16:51:09+00:00",
     "detail": "send_local=2026-12-07T08:45:00+00:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-07T08:45:02Z",
+    "ts_local": "2026-12-07T08:45:02+00:00",
+    "detail": ""
    }
   ],
   "name": "Jakob N. Foerster",
@@ -45031,7 +45037,7 @@
   "slot_utc": "2026-12-07T08:30:00Z",
   "send_utc": "2026-12-07T08:45:00Z",
   "send_local": "2026-12-07T08:45:00+00:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
