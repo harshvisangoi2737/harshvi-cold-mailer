@@ -45613,6 +45613,12 @@
     "ts_utc": "2026-12-06T23:38:02Z",
     "ts_local": "2026-12-07T08:38:02+09:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-07T01:01:07Z",
+    "ts_local": "2026-12-07T10:01:07+09:00",
+    "detail": ""
    }
   ],
   "name": "Jinyoung Han",
@@ -45629,9 +45635,9 @@
   "slot_utc": "2026-12-06T23:30:00Z",
   "send_utc": "2026-12-06T23:38:00Z",
   "send_local": "2026-12-07T08:38:00+09:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 53
  },
  {
   "id": "H1140",
