@@ -48423,6 +48423,12 @@
     "ts_utc": "2026-12-07T08:56:02Z",
     "ts_local": "2026-12-07T08:56:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T09:01:08Z",
+    "ts_local": "2026-12-08T09:01:08+00:00",
+    "detail": ""
    }
   ],
   "name": "Adrian Hilton",
@@ -48439,9 +48445,9 @@
   "slot_utc": "2026-12-07T08:30:00Z",
   "send_utc": "2026-12-07T08:56:00Z",
   "send_local": "2026-12-07T08:56:00+00:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 62
  },
  {
   "id": "H1193",
@@ -50743,6 +50749,12 @@
     "ts_utc": "2026-12-08T08:40:02Z",
     "ts_local": "2026-12-08T08:40:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T09:01:08Z",
+    "ts_local": "2026-12-08T09:01:08+00:00",
+    "detail": ""
    }
   ],
   "name": "Marloes Peeters",
@@ -50760,7 +50772,7 @@
   "send_utc": "2026-12-08T08:40:00Z",
   "send_local": "2026-12-08T08:40:00+00:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -53453,6 +53465,12 @@
     "ts_utc": "2026-12-08T07:39:02Z",
     "ts_local": "2026-12-08T08:39:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T09:01:08Z",
+    "ts_local": "2026-12-08T10:01:08+01:00",
+    "detail": ""
    }
   ],
   "name": "Evelyn Ploetz",
@@ -53469,9 +53487,9 @@
   "slot_utc": "2026-12-08T07:30:00Z",
   "send_utc": "2026-12-08T07:39:00Z",
   "send_local": "2026-12-08T08:39:00+01:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 61
  },
  {
   "id": "H1327",
