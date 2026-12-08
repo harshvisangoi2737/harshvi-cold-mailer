@@ -52895,6 +52895,12 @@
     "ts_utc": "2026-12-07T22:02:02Z",
     "ts_local": "2026-12-08T08:32:02+10:30",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T20:49:00Z",
+    "ts_local": "2026-12-09T07:19:00+10:30",
+    "detail": ""
    }
   ],
   "name": "Lewis Mitchell",
@@ -52911,9 +52917,9 @@
   "slot_utc": "2026-12-07T22:00:00Z",
   "send_utc": "2026-12-07T22:02:00Z",
   "send_local": "2026-12-08T08:32:00+10:30",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 70
  },
  {
   "id": "H1303",
