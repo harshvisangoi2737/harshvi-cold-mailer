@@ -54307,6 +54307,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T10:51:09-06:00",
     "detail": "send_local=2026-12-08T08:44:00-06:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-08T14:44:02Z",
+    "ts_local": "2026-12-08T08:44:02-06:00",
+    "detail": ""
    }
   ],
   "name": "Cheng Zhang",
@@ -54323,7 +54329,7 @@
   "slot_utc": "2026-12-08T14:30:00Z",
   "send_utc": "2026-12-08T14:44:00Z",
   "send_local": "2026-12-08T08:44:00-06:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
