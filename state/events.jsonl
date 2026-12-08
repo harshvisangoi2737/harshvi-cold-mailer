@@ -5171,3 +5171,4 @@
 {"id": "H1399", "event": "auto_reply", "ts_utc": "2026-12-08T14:47:09Z", "ts_local": "2026-12-08T09:47:09-05:00", "detail": ""}
 {"id": "H1295", "event": "auto_reply", "ts_utc": "2026-12-08T14:47:09Z", "ts_local": "2026-12-08T08:47:09-06:00", "detail": ""}
 {"id": "H1329", "event": "bounced", "ts_utc": "2026-12-08T14:52:44Z", "ts_local": "2026-12-08T09:52:44-05:00", "detail": ""}
+{"id": "H1252", "event": "sent", "ts_utc": "2026-12-08T15:30:04Z", "ts_local": "2026-12-08T08:30:04-07:00", "detail": ""}
