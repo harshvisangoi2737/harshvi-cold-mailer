@@ -58241,6 +58241,12 @@
     "ts_utc": "2026-12-08T21:31:02Z",
     "ts_local": "2026-12-09T08:31:02+11:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T21:42:09Z",
+    "ts_local": "2026-12-09T08:42:09+11:00",
+    "detail": ""
    }
   ],
   "name": "Clément L. Canonne",
@@ -58258,7 +58264,7 @@
   "send_utc": "2026-12-08T21:31:00Z",
   "send_local": "2026-12-09T08:31:00+11:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -62233,6 +62239,12 @@
     "ts_utc": "2026-12-08T21:39:02Z",
     "ts_local": "2026-12-09T08:39:02+11:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T21:42:09Z",
+    "ts_local": "2026-12-09T08:42:09+11:00",
+    "detail": ""
    }
   ],
   "name": "Lexing Xie",
@@ -62250,7 +62262,7 @@
   "send_utc": "2026-12-08T21:39:00Z",
   "send_local": "2026-12-09T08:39:00+11:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
