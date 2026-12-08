@@ -59161,6 +59161,12 @@
     "ts_utc": "2026-12-08T21:33:02Z",
     "ts_local": "2026-12-09T08:33:02+11:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T22:25:35Z",
+    "ts_local": "2026-12-09T09:25:35+11:00",
+    "detail": ""
    }
   ],
   "name": "Cezary Kaliszyk",
@@ -59177,9 +59183,9 @@
   "slot_utc": "2026-12-08T21:30:00Z",
   "send_utc": "2026-12-08T21:33:00Z",
   "send_local": "2026-12-09T08:33:00+11:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 71
  },
  {
   "id": "H1467",
