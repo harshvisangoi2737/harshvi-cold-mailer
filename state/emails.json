@@ -23273,6 +23273,12 @@
     "ts_utc": "2026-12-02T16:45:02Z",
     "ts_local": "2026-12-02T08:45:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T18:56:23Z",
+    "ts_local": "2026-12-08T10:56:23-08:00",
+    "detail": ""
    }
   ],
   "name": "Roy Fox",
@@ -23289,9 +23295,9 @@
   "slot_utc": "2026-12-02T16:30:00Z",
   "send_utc": "2026-12-02T16:45:00Z",
   "send_local": "2026-12-02T08:45:00-08:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 69
  },
  {
   "id": "H0570",
@@ -53615,6 +53621,12 @@
     "ts_utc": "2026-12-08T16:40:02Z",
     "ts_local": "2026-12-08T08:40:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-08T18:56:23Z",
+    "ts_local": "2026-12-08T10:56:23-08:00",
+    "detail": ""
    }
   ],
   "name": "Eamonn J. Keogh",
@@ -53631,9 +53643,9 @@
   "slot_utc": "2026-12-08T16:30:00Z",
   "send_utc": "2026-12-08T16:40:00Z",
   "send_local": "2026-12-08T08:40:00-08:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 68
  },
  {
   "id": "H1321",
