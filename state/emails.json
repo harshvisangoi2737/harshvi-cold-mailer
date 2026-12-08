@@ -51125,6 +51125,12 @@
     "ts_utc": "2026-12-08T13:43:02Z",
     "ts_local": "2026-12-08T08:43:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T14:47:09Z",
+    "ts_local": "2026-12-08T09:47:09-05:00",
+    "detail": ""
    }
   ],
   "name": "Fengqi You",
@@ -51142,7 +51148,7 @@
   "send_utc": "2026-12-08T13:43:00Z",
   "send_local": "2026-12-08T08:43:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -52507,6 +52513,12 @@
     "ts_utc": "2026-12-08T14:36:02Z",
     "ts_local": "2026-12-08T08:36:02-06:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T14:47:09Z",
+    "ts_local": "2026-12-08T08:47:09-06:00",
+    "detail": ""
    }
   ],
   "name": "Izabela Szlufarska",
@@ -52524,7 +52536,7 @@
   "send_utc": "2026-12-08T14:36:00Z",
   "send_local": "2026-12-08T08:36:00-06:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -56613,6 +56625,12 @@
     "ts_utc": "2026-12-08T14:22:02Z",
     "ts_local": "2026-12-08T09:22:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T14:47:09Z",
+    "ts_local": "2026-12-08T09:47:09-05:00",
+    "detail": ""
    }
   ],
   "name": "Finale Doshi-Velez",
@@ -56630,7 +56648,7 @@
   "send_utc": "2026-12-08T14:22:00Z",
   "send_local": "2026-12-08T09:22:00-05:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
