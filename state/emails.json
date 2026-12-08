@@ -50665,6 +50665,12 @@
     "ts_utc": "2026-12-08T16:34:02Z",
     "ts_local": "2026-12-08T08:34:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T16:49:09Z",
+    "ts_local": "2026-12-08T08:49:09-08:00",
+    "detail": ""
    }
   ],
   "name": "Yusu Wang",
@@ -50682,7 +50688,7 @@
   "send_utc": "2026-12-08T16:34:00Z",
   "send_local": "2026-12-08T08:34:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -54661,6 +54667,12 @@
     "ts_utc": "2026-12-08T16:41:02Z",
     "ts_local": "2026-12-08T08:41:02-08:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-08T16:49:09Z",
+    "ts_local": "2026-12-08T08:49:09-08:00",
+    "detail": ""
    }
   ],
   "name": "Li Fei-Fei",
@@ -54678,7 +54690,7 @@
   "send_utc": "2026-12-08T16:41:00Z",
   "send_local": "2026-12-08T08:41:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
