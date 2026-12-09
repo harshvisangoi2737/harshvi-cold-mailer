@@ -59243,6 +59243,12 @@
     "ts_utc": "2026-12-09T15:32:02Z",
     "ts_local": "2026-12-09T08:32:02-07:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "bounced",
+    "ts_utc": "2026-12-09T15:36:07Z",
+    "ts_local": "2026-12-09T08:36:07-07:00",
+    "detail": ""
    }
   ],
   "name": "Yanjie Fu",
@@ -59259,8 +59265,8 @@
   "slot_utc": "2026-12-09T15:30:00Z",
   "send_utc": "2026-12-09T15:32:00Z",
   "send_local": "2026-12-09T08:32:00-07:00",
-  "status": "sent",
-  "reply_label": "",
+  "status": "bounced",
+  "reply_label": "bounce",
   "issue": null
  },
  {
