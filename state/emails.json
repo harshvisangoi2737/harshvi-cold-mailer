@@ -53531,6 +53531,12 @@
     "ts_utc": "2026-12-08T08:48:02Z",
     "ts_local": "2026-12-08T08:48:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-09T23:43:27Z",
+    "ts_local": "2026-12-09T23:43:27+00:00",
+    "detail": ""
    }
   ],
   "name": "Shozeb M Haider",
@@ -53547,9 +53553,9 @@
   "slot_utc": "2026-12-08T08:30:00Z",
   "send_utc": "2026-12-08T08:48:00Z",
   "send_local": "2026-12-08T08:48:00+00:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 79
  },
  {
   "id": "H1318",
