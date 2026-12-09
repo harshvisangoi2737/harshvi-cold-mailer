@@ -62591,6 +62591,12 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T17:51:09+01:00",
     "detail": "send_local=2026-12-09T08:46:00+01:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-09T07:46:02Z",
+    "ts_local": "2026-12-09T08:46:02+01:00",
+    "detail": ""
    }
   ],
   "name": "Yann Chevaleyre",
@@ -62607,7 +62613,7 @@
   "slot_utc": "2026-12-09T07:30:00Z",
   "send_utc": "2026-12-09T07:46:00Z",
   "send_local": "2026-12-09T08:46:00+01:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
