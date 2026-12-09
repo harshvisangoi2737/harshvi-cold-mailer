@@ -5480,3 +5480,4 @@
 {"id": "H1659", "event": "sent_copy_failed", "ts_utc": "2026-12-09T22:00:04Z", "ts_local": "2026-12-10T08:30:04+10:30", "detail": "TimeoutError"}
 {"id": "H1673", "event": "sent", "ts_utc": "2026-12-09T22:01:08Z", "ts_local": "2026-12-10T08:31:08+10:30", "detail": ""}
 {"id": "H1673", "event": "sent_copy_failed", "ts_utc": "2026-12-09T22:01:08Z", "ts_local": "2026-12-10T08:31:08+10:30", "detail": "APPEND to Sent returned NO"}
+{"id": "H1732", "event": "auto_reply", "ts_utc": "2026-12-09T22:01:16Z", "ts_local": "2026-12-10T09:01:16+11:00", "detail": ""}

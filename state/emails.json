@@ -69779,6 +69779,12 @@
     "ts_utc": "2026-12-09T21:34:02Z",
     "ts_local": "2026-12-10T08:34:02+11:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T22:01:16Z",
+    "ts_local": "2026-12-10T09:01:16+11:00",
+    "detail": ""
    }
   ],
   "name": "Martina H. Stenzel",
@@ -69796,7 +69802,7 @@
   "send_utc": "2026-12-09T21:34:00Z",
   "send_local": "2026-12-10T08:34:00+11:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
