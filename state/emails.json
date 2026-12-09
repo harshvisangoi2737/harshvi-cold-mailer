@@ -59949,6 +59949,12 @@
     "ts_utc": "2026-12-08T23:34:02Z",
     "ts_local": "2026-12-09T08:34:02+09:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-09T01:18:18Z",
+    "ts_local": "2026-12-09T10:18:18+09:00",
+    "detail": ""
    }
   ],
   "name": "Rio Yokota",
@@ -59965,9 +59971,9 @@
   "slot_utc": "2026-12-08T23:30:00Z",
   "send_utc": "2026-12-08T23:34:00Z",
   "send_local": "2026-12-09T08:34:00+09:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 72
  },
  {
   "id": "H1487",
