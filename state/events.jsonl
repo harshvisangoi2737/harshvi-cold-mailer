@@ -5464,3 +5464,5 @@
 {"id": "H1559", "event": "auto_reply", "ts_utc": "2026-12-09T16:50:06Z", "ts_local": "2026-12-09T08:50:06-08:00", "detail": ""}
 {"id": "H1597", "event": "auto_reply", "ts_utc": "2026-12-09T16:51:18Z", "ts_local": "2026-12-09T08:51:18-08:00", "detail": ""}
 {"id": "H0076", "event": "replied", "ts_utc": "2026-12-09T17:28:06Z", "ts_local": "2026-12-09T17:28:06+00:00", "detail": ""}
+{"id": "H1636", "event": "sent", "ts_utc": "2026-12-09T21:30:04Z", "ts_local": "2026-12-10T08:30:04+11:00", "detail": ""}
+{"id": "H1636", "event": "sent_copy_failed", "ts_utc": "2026-12-09T21:30:04Z", "ts_local": "2026-12-10T08:30:04+11:00", "detail": "APPEND to Sent returned NO"}
