@@ -50609,6 +50609,12 @@
     "ts_utc": "2026-12-08T14:33:02Z",
     "ts_local": "2026-12-08T08:33:02-06:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-09T23:42:07Z",
+    "ts_local": "2026-12-09T17:42:07-06:00",
+    "detail": ""
    }
   ],
   "name": "Donald G. Truhlar",
@@ -50625,9 +50631,9 @@
   "slot_utc": "2026-12-08T14:30:00Z",
   "send_utc": "2026-12-08T14:33:00Z",
   "send_local": "2026-12-08T08:33:00-06:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 78
  },
  {
   "id": "H1246",
