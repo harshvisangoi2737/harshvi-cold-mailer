@@ -64075,6 +64075,12 @@
     "ts_utc": "2026-12-09T08:59:02Z",
     "ts_local": "2026-12-09T08:59:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T09:01:25Z",
+    "ts_local": "2026-12-09T09:01:25+00:00",
+    "detail": ""
    }
   ],
   "name": "Philip Torr",
@@ -64092,7 +64098,7 @@
   "send_utc": "2026-12-09T08:59:00Z",
   "send_local": "2026-12-09T08:59:00+00:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
