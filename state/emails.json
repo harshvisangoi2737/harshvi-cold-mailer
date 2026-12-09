@@ -60195,6 +60195,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T10:51:09-06:00",
     "detail": "send_local=2026-12-09T08:37:00-06:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-09T14:37:02Z",
+    "ts_local": "2026-12-09T08:37:02-06:00",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-09T14:37:02Z",
+    "ts_local": "2026-12-09T08:37:02-06:00",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Michael Bâldea",
@@ -60211,7 +60223,7 @@
   "slot_utc": "2026-12-09T14:30:00Z",
   "send_utc": "2026-12-09T14:37:00Z",
   "send_local": "2026-12-09T08:37:00-06:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
