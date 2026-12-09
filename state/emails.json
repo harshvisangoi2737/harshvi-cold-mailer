@@ -61237,6 +61237,12 @@
     "ts_utc": "2026-12-09T16:39:02Z",
     "ts_local": "2026-12-09T08:39:02-08:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T16:50:06Z",
+    "ts_local": "2026-12-09T08:50:06-08:00",
+    "detail": ""
    }
   ],
   "name": "Shyue Ping Ong",
@@ -61254,7 +61260,7 @@
   "send_utc": "2026-12-09T16:39:00Z",
   "send_local": "2026-12-09T08:39:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -63505,6 +63511,12 @@
     "ts_utc": "2026-12-09T16:45:02Z",
     "ts_local": "2026-12-09T08:45:02-08:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T16:50:06Z",
+    "ts_local": "2026-12-09T08:50:06-08:00",
+    "detail": ""
    }
   ],
   "name": "Yuanyuan Shi",
@@ -63522,7 +63534,7 @@
   "send_utc": "2026-12-09T16:45:00Z",
   "send_local": "2026-12-09T08:45:00-08:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
