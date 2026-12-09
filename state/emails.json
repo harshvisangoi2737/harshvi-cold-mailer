@@ -57445,6 +57445,12 @@
     "ts_utc": "2026-12-09T08:31:02Z",
     "ts_local": "2026-12-09T08:31:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T08:59:08Z",
+    "ts_local": "2026-12-09T08:59:08+00:00",
+    "detail": ""
    }
   ],
   "name": "Frank Keller",
@@ -57462,7 +57468,7 @@
   "send_utc": "2026-12-09T08:31:00Z",
   "send_local": "2026-12-09T08:31:00+00:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -58551,6 +58557,12 @@
     "ts_utc": "2026-12-09T02:55:23Z",
     "ts_local": "2026-12-09T13:55:23+11:00",
     "detail": ""
+   },
+   {
+    "event": "replied_again",
+    "ts_utc": "2026-12-09T08:59:08Z",
+    "ts_local": "2026-12-09T19:59:08+11:00",
+    "detail": ""
    }
   ],
   "name": "Antonio Tricoli",
@@ -59013,6 +59025,12 @@
     "ts_utc": "2026-12-09T08:37:02Z",
     "ts_local": "2026-12-09T08:37:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T08:59:08Z",
+    "ts_local": "2026-12-09T08:59:08+00:00",
+    "detail": ""
    }
   ],
   "name": "Carolina Scarton",
@@ -59030,7 +59048,7 @@
   "send_utc": "2026-12-09T08:37:00Z",
   "send_local": "2026-12-09T08:37:00+00:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {
@@ -61829,6 +61847,12 @@
     "ts_utc": "2026-12-09T08:48:02Z",
     "ts_local": "2026-12-09T08:48:02+00:00",
     "detail": ""
+   },
+   {
+    "event": "auto_reply",
+    "ts_utc": "2026-12-09T08:59:08Z",
+    "ts_local": "2026-12-09T08:59:08+00:00",
+    "detail": ""
    }
   ],
   "name": "Helen Yannakoudakis",
@@ -61846,7 +61870,7 @@
   "send_utc": "2026-12-09T08:48:00Z",
   "send_local": "2026-12-09T08:48:00+00:00",
   "status": "sent",
-  "reply_label": "",
+  "reply_label": "auto_reply",
   "issue": null
  },
  {

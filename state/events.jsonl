@@ -5316,3 +5316,7 @@
 {"id": "H1579", "event": "sent", "ts_utc": "2026-12-09T08:57:02Z", "ts_local": "2026-12-09T08:57:02+00:00", "detail": ""}
 {"id": "H1582", "event": "sent", "ts_utc": "2026-12-09T08:58:02Z", "ts_local": "2026-12-09T08:58:02+00:00", "detail": ""}
 {"id": "H1592", "event": "sent", "ts_utc": "2026-12-09T08:59:02Z", "ts_local": "2026-12-09T08:59:02+00:00", "detail": ""}
+{"id": "H1444", "event": "replied_again", "ts_utc": "2026-12-09T08:59:08Z", "ts_local": "2026-12-09T19:59:08+11:00", "detail": ""}
+{"id": "H1415", "event": "auto_reply", "ts_utc": "2026-12-09T08:59:08Z", "ts_local": "2026-12-09T08:59:08+00:00", "detail": ""}
+{"id": "H1456", "event": "auto_reply", "ts_utc": "2026-12-09T08:59:08Z", "ts_local": "2026-12-09T08:59:08+00:00", "detail": ""}
+{"id": "H1533", "event": "auto_reply", "ts_utc": "2026-12-09T08:59:08Z", "ts_local": "2026-12-09T08:59:08+00:00", "detail": ""}
