@@ -72695,6 +72695,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T11:51:09-05:00",
     "detail": "send_local=2026-12-10T09:18:00-05:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-10T14:18:02Z",
+    "ts_local": "2026-12-10T09:18:02-05:00",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-10T14:18:02Z",
+    "ts_local": "2026-12-10T09:18:02-05:00",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Zachary A. H. Goodwin",
@@ -72711,7 +72723,7 @@
   "slot_utc": "2026-12-10T13:30:00Z",
   "send_utc": "2026-12-10T14:18:00Z",
   "send_local": "2026-12-10T09:18:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
