@@ -68233,6 +68233,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T09:51:09-07:00",
     "detail": "send_local=2026-12-10T08:32:00-07:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-10T15:32:02Z",
+    "ts_local": "2026-12-10T08:32:02-07:00",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-10T15:32:02Z",
+    "ts_local": "2026-12-10T08:32:02-07:00",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Kenneth Marino",
@@ -68249,7 +68261,7 @@
   "slot_utc": "2026-12-10T15:30:00Z",
   "send_utc": "2026-12-10T15:32:00Z",
   "send_local": "2026-12-10T08:32:00-07:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
