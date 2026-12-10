@@ -65735,6 +65735,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T11:51:09-05:00",
     "detail": "send_local=2026-12-10T08:33:00-05:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-10T13:33:06Z",
+    "ts_local": "2026-12-10T08:33:06-05:00",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-10T13:33:06Z",
+    "ts_local": "2026-12-10T08:33:06-05:00",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Ahmad Mohaddespour",
@@ -65751,7 +65763,7 @@
   "slot_utc": "2026-12-10T13:30:00Z",
   "send_utc": "2026-12-10T13:33:00Z",
   "send_local": "2026-12-10T08:33:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
