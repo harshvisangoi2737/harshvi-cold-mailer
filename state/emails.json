@@ -71891,6 +71891,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T22:21:09+05:30",
     "detail": "send_local=2026-12-10T08:32:00+05:30"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-10T03:02:02Z",
+    "ts_local": "2026-12-10T08:32:02+05:30",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-10T03:02:02Z",
+    "ts_local": "2026-12-10T08:32:02+05:30",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Sreedevi Upadhyayula",
@@ -71907,7 +71919,7 @@
   "slot_utc": "2026-12-10T03:00:00Z",
   "send_utc": "2026-12-10T03:02:00Z",
   "send_local": "2026-12-10T08:32:00+05:30",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
