@@ -68141,6 +68141,12 @@
     "ts_utc": "2026-12-10T05:30:04Z",
     "ts_local": "2026-12-10T08:30:04+03:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-10T05:37:02Z",
+    "ts_local": "2026-12-10T08:37:02+03:00",
+    "detail": ""
    }
   ],
   "name": "S. Mani Sarathy",
@@ -68157,9 +68163,9 @@
   "slot_utc": "2026-12-10T05:30:00Z",
   "send_utc": "2026-12-10T05:30:00Z",
   "send_local": "2026-12-10T08:30:00+03:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 82
  },
  {
   "id": "H1679",
