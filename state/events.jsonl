@@ -5615,3 +5615,5 @@
 {"id": "H1761", "event": "sent_copy_failed", "ts_utc": "2026-12-10T07:47:02Z", "ts_local": "2026-12-10T08:47:02+01:00", "detail": "APPEND to Sent returned NO"}
 {"id": "H1767", "event": "sent", "ts_utc": "2026-12-10T07:48:02Z", "ts_local": "2026-12-10T08:48:02+01:00", "detail": ""}
 {"id": "H1767", "event": "sent_copy_failed", "ts_utc": "2026-12-10T07:48:02Z", "ts_local": "2026-12-10T08:48:02+01:00", "detail": "APPEND to Sent returned NO"}
+{"id": "H1773", "event": "sent", "ts_utc": "2026-12-10T07:49:02Z", "ts_local": "2026-12-10T08:49:02+01:00", "detail": ""}
+{"id": "H1773", "event": "sent_copy_failed", "ts_utc": "2026-12-10T07:49:02Z", "ts_local": "2026-12-10T08:49:02+01:00", "detail": "APPEND to Sent returned NO"}
