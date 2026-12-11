@@ -74591,6 +74591,18 @@
     "ts_utc": "2026-11-29T16:51:09Z",
     "ts_local": "2026-11-29T11:51:09-05:00",
     "detail": "send_local=2026-12-11T08:30:00-05:00"
+   },
+   {
+    "event": "sent",
+    "ts_utc": "2026-12-11T13:30:05Z",
+    "ts_local": "2026-12-11T08:30:05-05:00",
+    "detail": ""
+   },
+   {
+    "event": "sent_copy_failed",
+    "ts_utc": "2026-12-11T13:30:05Z",
+    "ts_local": "2026-12-11T08:30:05-05:00",
+    "detail": "APPEND to Sent returned NO"
    }
   ],
   "name": "Hafiz Ghulam Abbas",
@@ -74607,7 +74619,7 @@
   "slot_utc": "2026-12-11T13:30:00Z",
   "send_utc": "2026-12-11T13:30:00Z",
   "send_local": "2026-12-11T08:30:00-05:00",
-  "status": "scheduled",
+  "status": "sent",
   "reply_label": "",
   "issue": null
  },
