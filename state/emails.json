@@ -73971,6 +73971,12 @@
     "ts_utc": "2026-12-10T16:53:02Z",
     "ts_local": "2026-12-10T08:53:02-08:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "bounced",
+    "ts_utc": "2026-12-12T17:59:37Z",
+    "ts_local": "2026-12-12T09:59:37-08:00",
+    "detail": ""
    }
   ],
   "name": "Xingcai Zhang",
@@ -73987,8 +73993,8 @@
   "slot_utc": "2026-12-10T16:30:00Z",
   "send_utc": "2026-12-10T16:53:00Z",
   "send_local": "2026-12-10T08:53:00-08:00",
-  "status": "sent",
-  "reply_label": "",
+  "status": "bounced",
+  "reply_label": "bounce",
   "issue": null
  },
  {
