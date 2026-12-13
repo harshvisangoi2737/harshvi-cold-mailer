@@ -64103,6 +64103,12 @@
     "ts_utc": "2026-12-09T07:47:02Z",
     "ts_local": "2026-12-09T08:47:02+01:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-13T11:34:50Z",
+    "ts_local": "2026-12-13T12:34:50+01:00",
+    "detail": ""
    }
   ],
   "name": "Suzan Verberne",
@@ -64119,9 +64125,9 @@
   "slot_utc": "2026-12-09T07:30:00Z",
   "send_utc": "2026-12-09T07:47:00Z",
   "send_local": "2026-12-09T08:47:00+01:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 84
  },
  {
   "id": "H1573",
