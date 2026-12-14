@@ -60793,6 +60793,12 @@
     "ts_utc": "2026-12-09T16:38:02Z",
     "ts_local": "2026-12-09T08:38:02-08:00",
     "detail": "APPEND to Sent returned NO"
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-14T03:18:55Z",
+    "ts_local": "2026-12-13T19:18:55-08:00",
+    "detail": ""
    }
   ],
   "name": "Pengtao Xie",
@@ -60809,9 +60815,9 @@
   "slot_utc": "2026-12-09T16:30:00Z",
   "send_utc": "2026-12-09T16:38:00Z",
   "send_local": "2026-12-09T08:38:00-08:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 86
  },
  {
   "id": "H1494",
