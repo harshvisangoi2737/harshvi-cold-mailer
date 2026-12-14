@@ -54373,6 +54373,12 @@
     "ts_utc": "2026-12-08T14:43:02Z",
     "ts_local": "2026-12-08T08:43:02-06:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-14T15:28:43Z",
+    "ts_local": "2026-12-14T09:28:43-06:00",
+    "detail": ""
    }
   ],
   "name": "Nate Veldt",
@@ -54389,9 +54395,9 @@
   "slot_utc": "2026-12-08T14:30:00Z",
   "send_utc": "2026-12-08T14:43:00Z",
   "send_local": "2026-12-08T08:43:00-06:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 88
  },
  {
   "id": "H1338",
