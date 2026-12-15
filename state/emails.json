@@ -45795,6 +45795,12 @@
     "ts_utc": "2026-12-07T13:55:02Z",
     "ts_local": "2026-12-07T08:55:02-05:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-15T16:59:16Z",
+    "ts_local": "2026-12-15T11:59:16-05:00",
+    "detail": ""
    }
   ],
   "name": "Shixiang Zhu",
@@ -45811,9 +45817,9 @@
   "slot_utc": "2026-12-07T13:30:00Z",
   "send_utc": "2026-12-07T13:55:00Z",
   "send_local": "2026-12-07T08:55:00-05:00",
-  "status": "sent",
-  "reply_label": "",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 90
  },
  {
   "id": "H1127",
