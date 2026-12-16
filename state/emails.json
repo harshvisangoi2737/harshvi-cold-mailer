@@ -58613,6 +58613,12 @@
     "ts_utc": "2026-12-08T21:42:09Z",
     "ts_local": "2026-12-09T08:42:09+11:00",
     "detail": ""
+   },
+   {
+    "event": "replied",
+    "ts_utc": "2026-12-16T07:47:10Z",
+    "ts_local": "2026-12-16T18:47:10+11:00",
+    "detail": ""
    }
   ],
   "name": "Clément L. Canonne",
@@ -58629,9 +58635,9 @@
   "slot_utc": "2026-12-08T21:30:00Z",
   "send_utc": "2026-12-08T21:31:00Z",
   "send_local": "2026-12-09T08:31:00+11:00",
-  "status": "sent",
-  "reply_label": "auto_reply",
-  "issue": null
+  "status": "replied",
+  "reply_label": "unclear",
+  "issue": 91
  },
  {
   "id": "H1441",
